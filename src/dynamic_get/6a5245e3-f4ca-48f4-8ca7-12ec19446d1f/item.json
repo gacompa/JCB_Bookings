@@ -1,0 +1,56 @@
+{
+    "name": "Reservation",
+    "main_source": 1,
+    "gettype": 1,
+    "php_calculation": "",
+    "php_router_parse": "",
+    "add_php_after_getitems": 0,
+    "add_php_router_parse": 0,
+    "view_selection": "a.id AS id\r\na.asset_id AS asset_id\r\na.reservation_type AS reservation_type\r\na.reservation_status AS reservation_status\r\na.gdpr_consent AS gdpr_consent\r\na.id_code AS id_code\r\na.group_name AS group_name\r\na.unit_type AS unit_type\r\na.region AS region\r\na.applicant_name AS applicant_name\r\na.applicant_email AS applicant_email\r\na.applicant_phone AS applicant_phone\r\na.chief_name AS chief_name\r\na.chief_email AS chief_email\r\na.chief_phone AS chief_phone\r\na.datefirststop AS datefirststop\r\na.participants AS participants\r\na.assistant_presence AS assistant_presence\r\na.stop_01 AS stop_01\r\na.stop_02 AS stop_02\r\na.stop_03 AS stop_03\r\na.stop_04 AS stop_04\r\na.stop_05 AS stop_05\r\na.stop_06 AS stop_06\r\na.stop_07 AS stop_07\r\na.stop_08 AS stop_08\r\na.stop_09 AS stop_09\r\na.stop_10 AS stop_10\r\na.notes AS notes\r\na.emailhp AS emailhp\r\na.published AS published\r\na.created_by AS created_by\r\na.modified_by AS modified_by\r\na.created AS created\r\na.modified AS modified\r\na.version AS version\r\na.hits AS hits\r\na.ordering AS ordering",
+    "add_php_before_getitems": 0,
+    "add_php_before_getitem": 0,
+    "add_php_after_getitem": 0,
+    "db_table_main": null,
+    "php_custom_get": null,
+    "plugin_events": null,
+    "db_selection": "",
+    "view_table_main": "e462d28d-4d9f-4d37-8e7b-d4e41eb944d7",
+    "add_php_getlistquery": 0,
+    "join_db_table": null,
+    "select_all": 0,
+    "php_before_getitem": "",
+    "getcustom": "",
+    "php_after_getitem": "",
+    "pagination": 1,
+    "php_getlistquery": "",
+    "php_before_getitems": "",
+    "filter": null,
+    "php_after_getitems": "",
+    "where": {
+        "where0": {
+            "table_key": "a.published",
+            "operator": 1,
+            "value_key": "1"
+        },
+        "where1": {
+            "table_key": "a.id",
+            "operator": 1,
+            "value_key": "$pk"
+        }
+    },
+    "order": null,
+    "addcalculation": 0,
+    "group": null,
+    "global": null,
+    "guid": "6a5245e3-f4ca-48f4-8ca7-12ec19446d1f",
+    "join_view_table": null,
+    "@dependencies": [
+        {
+            "key": "guid",
+            "value": "e462d28d-4d9f-4d37-8e7b-d4e41eb944d7",
+            "entity": "admin_view",
+            "table": "#__componentbuilder_admin_view",
+            "direction": "out"
+        }
+    ]
+}
