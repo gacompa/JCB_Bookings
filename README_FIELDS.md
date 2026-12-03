@@ -73,6 +73,8 @@ This preserves version control while allowing your own field improvements to liv
  - **Chief Name** | [Details](src/field/8ebec6c6-2632-4908-9e87-c4a3f4b11979) | [Settings](src/field/8ebec6c6-2632-4908-9e87-c4a3f4b11979/item.json)
  - **Chief Phone** | [Details](src/field/aa55023d-8d8c-43b4-8fec-0084a2f6686d) | [Settings](src/field/aa55023d-8d8c-43b4-8fec-0084a2f6686d/item.json)
  - **Comment** | [Details](src/field/e55e3e80-f07f-4938-9b57-07a8ebe8e7da) | [Settings](src/field/e55e3e80-f07f-4938-9b57-07a8ebe8e7da/item.json)
+ - **Confirmation text EN** | [Details](src/field/683adb26-5597-4c78-b1aa-7d6c597dd615) | [Settings](src/field/683adb26-5597-4c78-b1aa-7d6c597dd615/item.json)
+ - **Confirmation text IT** | [Details](src/field/4beb0c76-a751-453e-a520-3af5f24996b6) | [Settings](src/field/4beb0c76-a751-453e-a520-3af5f24996b6/item.json)
  - **Consenso_GDPR** | [Details](src/field/e3a70176-a60f-45fc-a27a-099c18887126) | [Settings](src/field/e3a70176-a60f-45fc-a27a-099c18887126/item.json)
  - **Credits** | [Details](src/field/897b1866-93ae-4c77-9d76-2d59fe32fc83) | [Settings](src/field/897b1866-93ae-4c77-9d76-2d59fe32fc83/item.json)
  - **DJ main topic** | [Details](src/field/38cb08ea-ff3b-4485-a623-dff243262632) | [Settings](src/field/38cb08ea-ff3b-4485-a623-dff243262632/item.json)
