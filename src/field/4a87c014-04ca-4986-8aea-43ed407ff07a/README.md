@@ -14,6 +14,8 @@ UNION ALL
 SELECT id, name, 1 AS sort_order
 FROM #__###component###_location
 WHERE published = 1
+UNION ALL
+SELECT 'other' AS id, 'Altro' AS name, 2 AS sort_order
 ORDER BY sort_order ASC, name ASC"
 	default=""
 	required="false"
