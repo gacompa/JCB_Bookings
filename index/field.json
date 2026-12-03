@@ -514,5 +514,17 @@
         "path": "src\/field\/3e4b3b64-2397-4ce3-9ae8-568c174bd576",
         "settings": "src\/field\/3e4b3b64-2397-4ce3-9ae8-568c174bd576\/item.json",
         "guid": "3e4b3b64-2397-4ce3-9ae8-568c174bd576"
+    },
+    "4beb0c76-a751-453e-a520-3af5f24996b6": {
+        "name": "Confirmation text IT",
+        "path": "src\/field\/4beb0c76-a751-453e-a520-3af5f24996b6",
+        "settings": "src\/field\/4beb0c76-a751-453e-a520-3af5f24996b6\/item.json",
+        "guid": "4beb0c76-a751-453e-a520-3af5f24996b6"
+    },
+    "683adb26-5597-4c78-b1aa-7d6c597dd615": {
+        "name": "Confirmation text EN",
+        "path": "src\/field\/683adb26-5597-4c78-b1aa-7d6c597dd615",
+        "settings": "src\/field\/683adb26-5597-4c78-b1aa-7d6c597dd615\/item.json",
+        "guid": "683adb26-5597-4c78-b1aa-7d6c597dd615"
     }
 }
