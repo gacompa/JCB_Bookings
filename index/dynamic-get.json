@@ -82,5 +82,11 @@
         "path": "src\/dynamic_get\/b9f88c0d-c1e5-470e-8f30-b0394ee1aff6",
         "settings": "src\/dynamic_get\/b9f88c0d-c1e5-470e-8f30-b0394ee1aff6\/item.json",
         "guid": "b9f88c0d-c1e5-470e-8f30-b0394ee1aff6"
+    },
+    "6a5245e3-f4ca-48f4-8ca7-12ec19446d1f": {
+        "name": "Reservation",
+        "path": "src\/dynamic_get\/6a5245e3-f4ca-48f4-8ca7-12ec19446d1f",
+        "settings": "src\/dynamic_get\/6a5245e3-f4ca-48f4-8ca7-12ec19446d1f\/item.json",
+        "guid": "6a5245e3-f4ca-48f4-8ca7-12ec19446d1f"
     }
 }
