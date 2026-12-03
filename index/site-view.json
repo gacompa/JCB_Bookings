@@ -131,5 +131,12 @@
         "path": "src\/site_view\/ba21a497-c1a5-40c2-a486-3d637bb1a9a5",
         "settings": "src\/site_view\/ba21a497-c1a5-40c2-a486-3d637bb1a9a5\/item.json",
         "guid": "ba21a497-c1a5-40c2-a486-3d637bb1a9a5"
+    },
+    "9c47e282-f3da-4979-aeff-70352908d84e": {
+        "name": "Reservation confirmation",
+        "desc": "Reservation confirmation",
+        "path": "src\/site_view\/9c47e282-f3da-4979-aeff-70352908d84e",
+        "settings": "src\/site_view\/9c47e282-f3da-4979-aeff-70352908d84e\/item.json",
+        "guid": "9c47e282-f3da-4979-aeff-70352908d84e"
     }
 }
