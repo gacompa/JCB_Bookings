@@ -115,6 +115,13 @@
         {
             "key": "joomla_component",
             "value": "2f178bc9-ea50-466d-8463-fcad5ca93908",
+            "entity": "component_config",
+            "table": "#__componentbuilder_component_config",
+            "direction": "in"
+        },
+        {
+            "key": "joomla_component",
+            "value": "2f178bc9-ea50-466d-8463-fcad5ca93908",
             "entity": "component_dashboard",
             "table": "#__componentbuilder_component_dashboard",
             "direction": "in"
