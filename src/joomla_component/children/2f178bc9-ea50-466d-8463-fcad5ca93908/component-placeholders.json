@@ -1,0 +1,34 @@
+{
+    "joomla_component": "2f178bc9-ea50-466d-8463-fcad5ca93908",
+    "addplaceholders": {
+        "addplaceholders0": {
+            "target": "COM_BOOKINGS_SUMMARY_TITLE",
+            "value": "Reservation summary"
+        },
+        "addplaceholders1": {
+            "target": "COM_BOOKINGS_SUMMARY_RECEIVED",
+            "value": "Your reservation has been received and will be managed by the team."
+        },
+        "addplaceholders2": {
+            "target": "COM_BOOKINGS_SUMMARY_PROCESS",
+            "value": "Please note that the confirmation will be given exclusively by direct contact with the team."
+        },
+        "addplaceholders3": {
+            "target": "COM_BOOKINGS_SUMMARY_CONSENT",
+            "value": "You have given your consent to the personal data processing on "
+        },
+        "addplaceholders4": {
+            "target": "COM_BOOKINGS_SUMMARY_RULES",
+            "value": "Please review the documents ruling the presence in the bases: PHP_EOL <a href=\"https:\/\/scoutcodera.it\/it\/basi\/norme-per-luso-delle-basi\">Rules of the bases<\/a> PHP_EOL <a href=\"https:\/\/scoutcodera.it\/it\/basi\/procedure-di-sicurezza\">Safety rules in the bases<\/a> PHP_EOL"
+        }
+    },
+    "@dependencies": [
+        {
+            "key": "guid",
+            "value": "2f178bc9-ea50-466d-8463-fcad5ca93908",
+            "entity": "joomla_component",
+            "table": "#__componentbuilder_joomla_component",
+            "direction": "out"
+        }
+    ]
+}
