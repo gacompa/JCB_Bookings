@@ -1,5 +1,5 @@
 ### JCB! Site View
-# Reservation confirmation (reservation_confirmation)
+# Reservation summary (reservation_summary)
 
 ## HTML:
 ```html
@@ -62,7 +62,13 @@ $item = $this->item ?? null;
 		</div>
 	<?php endif; ?>
 
-	<h1><?php echo Text::_('COM_BOOKINGS_RESERVATION_CONFIRMATION_TITLE'); ?></h1>
+<b><?php echo TEXT::_('Reservation summary '); ?></b></br>
+<p><?php echo TEXT::_('Your reservation has been received and will be managed by the team.'); ?></br>
+      <?php echo TEXT::_('Please note that the confirmation will be given exclusively by direct contact with the team'); ?></p></br>
+<p><?php echo TEXT::_('You have given your consent to the personal data processing on '); ?><?php echo $item->created ?></p>
+<p><?php echo TEXT::_('Please review the documents ruling the presence in the bases: </br> <a href="https://scoutcodera.it/it/basi/norme-per-luso-delle-basi">Rules of the bases</a> </br> <a href="https://scoutcodera.it/it/basi/procedure-di-sicurezza">Safety rules in the bases</a>'); ?></br>
+<p><?php echo TEXT::_('The team of Custodi delle basi'); ?></p>
+
 
 	<?php if (empty($item) || !\is_object($item)) : ?>
 		<div class="alert alert-warning">
