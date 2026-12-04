@@ -9,7 +9,7 @@
 	type="editor"
 	name="confirmation_text_en"
 	label="Confirmation EN"
-	default="Some text"
+	default="This is the introduction text in EN"
 	description=""
 	message=""
 	width=""
