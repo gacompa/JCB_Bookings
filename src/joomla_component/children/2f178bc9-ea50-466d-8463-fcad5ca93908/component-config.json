@@ -3,13 +3,23 @@
     "addconfig": {
         "addconfig0": {
             "field": "4beb0c76-a751-453e-a520-3af5f24996b6",
-            "custom_value": "Custom value per confirmation text",
-            "tabname": "Global"
+            "custom_value": "Italian custom value for confirmation text",
+            "tabname": "Specific"
         },
         "addconfig1": {
             "field": "683adb26-5597-4c78-b1aa-7d6c597dd615",
-            "custom_value": "English",
-            "tabname": "Global"
+            "custom_value": "English custom value for confirmation text",
+            "tabname": "Specific"
+        },
+        "addconfig2": {
+            "field": "73be6587-8248-4c25-81f6-b02f8c90e32e",
+            "custom_value": "Welcome message in italian",
+            "tabname": "specific"
+        },
+        "addconfig3": {
+            "field": "6601f4a7-328f-4ba3-b3db-42ca9b4d5734",
+            "custom_value": "Welcome message in English",
+            "tabname": "specific"
         }
     },
     "@dependencies": [
@@ -30,6 +40,20 @@
         {
             "key": "guid",
             "value": "683adb26-5597-4c78-b1aa-7d6c597dd615",
+            "entity": "field",
+            "table": "#__componentbuilder_field",
+            "direction": "out"
+        },
+        {
+            "key": "guid",
+            "value": "73be6587-8248-4c25-81f6-b02f8c90e32e",
+            "entity": "field",
+            "table": "#__componentbuilder_field",
+            "direction": "out"
+        },
+        {
+            "key": "guid",
+            "value": "6601f4a7-328f-4ba3-b3db-42ca9b4d5734",
             "entity": "field",
             "table": "#__componentbuilder_field",
             "direction": "out"
