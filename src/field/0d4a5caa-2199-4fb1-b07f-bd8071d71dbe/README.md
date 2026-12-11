@@ -11,7 +11,7 @@
 	label="Group name"
 	size=""
 	maxlength="128"
-	default="Group name"
+	default=""
 	description="Enter the name of the group"
 	class="text_area"
 	readonly="false"
