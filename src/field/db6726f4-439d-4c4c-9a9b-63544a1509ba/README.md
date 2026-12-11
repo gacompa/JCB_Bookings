@@ -15,14 +15,34 @@
 	layout="joomla.form.field.list-fancy-select"
 	multiple="false"
 	filter=""
-	required=""
+	required="true"
 	validate=""
-	option="0|Italia,
-1|Piemonte,
-2|Valle d'Aosta,
-3|Lombardia"
+	option="Piemonte,
+Valle Aosta,
+Lombardia,
+Veneto,
+Trentino AA,
+Friuli VG,
+Emilia Romagna,
+Liguria,
+Toscana,
+Marche,
+Umbria,
+Lazio,
+Abruzzo,
+Molise,
+Campania,
+Basilicata,
+Puglia,
+Calabria,
+Sicilia,
+Sardegna,
+Italia (es CFA),
+Estero,
+Not Scout,
+Other (specify in notes)"
 	useglobal=""
-	default="0"
+	default=""
 	showon=""
 	onchange=""
 />
@@ -30,7 +50,7 @@
 
 ## Database:
 - Data type: VARCHAR
-- Data length: 7
+- Data length: 255
 - Data default: 
 - Null switch: NULL
 - Index: NOT INDEX
