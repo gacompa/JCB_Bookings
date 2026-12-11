@@ -18,8 +18,8 @@
             "value": "You have given your consent to the personal data processing on "
         },
         "addplaceholders4": {
-            "target": "COM_BOOKINGS_SUMMARY_RULES",
-            "value": "Please review the documents ruling the presence in the bases: PHP_EOL <a href=\"https:\/\/scoutcodera.it\/it\/basi\/norme-per-luso-delle-basi\">Rules of the bases<\/a> PHP_EOL <a href=\"https:\/\/scoutcodera.it\/it\/basi\/procedure-di-sicurezza\">Safety rules in the bases<\/a> PHP_EOL"
+            "target": "SUMMARY_ RULES",
+            "value": "Please review the documents ruling the presence in the bases: <\/br> <a href=\"https:\/\/scoutcodera.it\/it\/basi\/norme-per-luso-delle-basi\">Rules of the bases<\/a> <\/br> <a href=\"https:\/\/scoutcodera.it\/it\/basi\/procedure-di-sicurezza\">Safety rules in the bases<\/a> <\/br>"
         }
     },
     "@dependencies": [
