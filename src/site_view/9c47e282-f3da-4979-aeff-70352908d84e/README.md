@@ -4,6 +4,7 @@
 ## HTML:
 ```html
 <?php
+
 if (!\function_exists('bookingsToString')) {
 	function bookingsToString($value): string
 	{
@@ -44,7 +45,7 @@ $langKey = 'confirmation_text_' . \strtolower(\substr($langTag, 0, 2));
 
 $confirmationRaw = \trim(bookingsToString($params->get($langKey, '')));
 if ($confirmationRaw === '') {
-	$confirmationRaw = \trim(bookingsToString($params->get('confirmation_text_it', '')));
+	$confirmationRaw = \trim(bookingsToString($params->get('reservation_summary_it', '')));
 }
 
 $confirmationHtml = '';
@@ -62,13 +63,28 @@ $item = $this->item ?? null;
 		</div>
 	<?php endif; ?>
 
-<b><?php echo TEXT::_('Reservation summary '); ?></b></br>
-<p><?php echo TEXT::_('Your reservation has been received and will be managed by the team.'); ?></br>
-      <?php echo TEXT::_('Please note that the confirmation will be given exclusively by direct contact with the team'); ?></p></br>
-<p><?php echo TEXT::_('You have given your consent to the personal data processing on '); ?><?php echo $item->created ?></p>
-<p><?php echo TEXT::_('Please review the documents ruling the presence in the bases: </br> <a href="https://scoutcodera.it/it/basi/norme-per-luso-delle-basi">Rules of the bases</a> </br> <a href="https://scoutcodera.it/it/basi/procedure-di-sicurezza">Safety rules in the bases</a>'); ?></br>
-<p><?php echo TEXT::_('The team of Custodi delle basi'); ?></p>
 
+<?php
+
+$app = Factory::getApplication();
+// 1. Primary: Joomla's active language tag (e.g. 'it-IT' or 'en-GB')
+$activeTag = strtolower((string) $app->getLanguage()->getTag());
+
+if (str_starts_with($activeTag, 'it')) {
+    $isItalian = true;
+} elseif (str_starts_with($activeTag, 'en')) {
+    $isItalian = false;
+} else {
+    // 2. Fallback: Browser Accept-Language header
+    $acceptLang = (string) $app->getInput()->server->getString('HTTP_ACCEPT_LANGUAGE', '');
+    $firstTag = strtolower(trim(explode(';', explode(',', $acceptLang)[0] ?? '')[0]));
+    $isItalian = str_starts_with($firstTag, 'it');
+}
+
+$params = ComponentHelper::getParams('com_bookings');
+$field = $isItalian ? 'confirmation_text_it' : 'confirmation_text_en';
+$confirmationText = (string) $params->get($field, '');
+?>
 
 	<?php if (empty($item) || !\is_object($item)) : ?>
 		<div class="alert alert-warning">
@@ -80,41 +96,71 @@ $item = $this->item ?? null;
 				<?php echo $confirmationHtml; ?>
 			</div>
 		<?php endif; ?>
-
-		<div class="table-responsive">
-			<table class="table table-striped table-bordered">
+			<table>
 				<tbody>
+
 					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_ID_LABEL'); ?></th>
-						<td><?php echo (int) ($item->id ?? 0); ?></td>
-					</tr>
-					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_ID_CODE_LABEL'); ?></th>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_ID_CODE_LABEL'); ?></strong></th>
 						<td><strong><?php echo bookingsEscape($item->id_code ?? ''); ?></strong></td>
 					</tr>
 					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_GROUP_NAME_LABEL'); ?></th>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_GROUP_NAME_LABEL'); ?></th>
 						<td><?php echo bookingsEscape($item->group_name ?? ''); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_RESERVATION_STATUS_LABEL'); ?></th>
-						<td><?php echo bookingsEscape($item->reservation_status ?? ''); ?></td>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_REGION_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->region ?? ''); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_DATEFIRSTSTOP_LABEL'); ?></th>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_UNIT_TYPE_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->unit_tape ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_NAME_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->applicant_name ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_PHONE_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->applicant_phone ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_EMAIL_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->applicant_email ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_NAME_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->chief_name ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_PHONE_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->chief_phone ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_EMAIL_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->chief_email ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_STOP_01_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->stop_01 ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_DATEFIRSTSTOP_LABEL'); ?></th>
 						<td><?php echo bookingsEscape($item->datefirststop ?? ''); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_PARTICIPANTS_LABEL'); ?></th>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_PARTICIPANTS_LABEL'); ?></th>
 						<td><?php echo bookingsEscape($item->participants ?? ''); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><?php echo Text::_('COM_BOOKINGS_FIELD_NOTES_LABEL'); ?></th>
-						<td><?php echo \nl2br(bookingsEscape($item->notes ?? '')); ?></td>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_ASSISTANT_PRESENCE_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->assistant_presence ?? ''); ?></td>
+					</tr>
+					<tr>
+						<th scope="row"><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_NOTES_LABEL'); ?></th>
+						<td><?php echo bookingsEscape($item->notes ?? ''); ?></td>
 					</tr>
 				</tbody>
 			</table>
-		</div>
 	<?php endif; ?>
 </div>
 ```
