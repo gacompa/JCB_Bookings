@@ -11,7 +11,7 @@
 	label="Applicant name"
 	size="40"
 	maxlength="50"
-	default="Some text"
+	default=""
 	description="Enter some description"
 	class="text_area"
 	readonly="false"
