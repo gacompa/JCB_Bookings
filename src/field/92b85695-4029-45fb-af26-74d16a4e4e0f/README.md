@@ -13,7 +13,7 @@
 	default=""
 	required=""
 	description="Show the title of the item"
-	class="inputbox"
+	class="inputbox_thick"
 	showon=""
 	onchange=""
 />
