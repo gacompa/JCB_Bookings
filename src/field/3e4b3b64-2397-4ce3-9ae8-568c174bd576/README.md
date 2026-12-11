@@ -11,14 +11,14 @@
 	label="Type of reservation"
 	description=""
 	message=""
-	class="hide-field"
+	class=""
 	layout="joomla.form.field.list-fancy-select"
 	multiple="false"
 	filter=""
 	required=""
 	validate=""
-	option="0|Hike,
-1|Trek"
+	option="Hike,
+Trek"
 	useglobal=""
 	default="0"
 	showon=""
