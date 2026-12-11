@@ -13,10 +13,11 @@
 	description="Date of first stop"
 	format="%Y-%m-%d"
 	filter="STRING"
+	validate=""
 	required="true"
 	todaybutton="false"
-	minyear="-120"
-	maxyear="-1"
+	minyear="0"
+	maxyear="1"
 />
 ```
 
