@@ -17,7 +17,7 @@
         },
         "1": {
             "field": "91b16b60-83b0-4eb5-8a0b-3300158962ce",
-            "list": "3",
+            "list": "1",
             "order_list": "1",
             "filter": "",
             "tab": "1",
@@ -185,7 +185,7 @@
             ]
         },
         "13": {
-            "field": "03995043-13fb-4ec7-bc66-e13434425a06",
+            "field": "7f496a03-f125-4379-af46-1cec6b335b13",
             "list": "1",
             "order_list": "11",
             "filter": "",
@@ -199,7 +199,7 @@
             ]
         },
         "14": {
-            "field": "7f496a03-f125-4379-af46-1cec6b335b13",
+            "field": "92b85695-4029-45fb-af26-74d16a4e4e0f",
             "list": "1",
             "order_list": "12",
             "filter": "",
@@ -213,7 +213,7 @@
             ]
         },
         "15": {
-            "field": "92b85695-4029-45fb-af26-74d16a4e4e0f",
+            "field": "03995043-13fb-4ec7-bc66-e13434425a06",
             "list": "1",
             "order_list": "13",
             "filter": "",
@@ -496,13 +496,6 @@
         },
         {
             "key": "guid",
-            "value": "03995043-13fb-4ec7-bc66-e13434425a06",
-            "entity": "field",
-            "table": "#__componentbuilder_field",
-            "direction": "out"
-        },
-        {
-            "key": "guid",
             "value": "7f496a03-f125-4379-af46-1cec6b335b13",
             "entity": "field",
             "table": "#__componentbuilder_field",
@@ -511,6 +504,13 @@
         {
             "key": "guid",
             "value": "92b85695-4029-45fb-af26-74d16a4e4e0f",
+            "entity": "field",
+            "table": "#__componentbuilder_field",
+            "direction": "out"
+        },
+        {
+            "key": "guid",
+            "value": "03995043-13fb-4ec7-bc66-e13434425a06",
             "entity": "field",
             "table": "#__componentbuilder_field",
             "direction": "out"
