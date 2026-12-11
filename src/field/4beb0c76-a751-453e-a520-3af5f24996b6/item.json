@@ -1,6 +1,6 @@
 {
-    "name": "Confirmation text IT",
-    "fieldtype": "76fe1250-6fa7-49e5-a0ee-f06d8d4c9f99",
+    "name": "Reservation summary IT",
+    "fieldtype": "51f288d2-6eaa-42bc-a182-a6f69b3032b8",
     "datatype": "VARCHAR",
     "indexes": "0",
     "null_switch": "NULL",
@@ -8,7 +8,7 @@
     "on_get_model_field": "",
     "on_save_model_field": "",
     "initiator_on_get_model": "",
-    "xml": "<field\n\ttype=\"textarea\"\n\tname=\"confirmation_text_it\"\n\tlabel=\"Confirmation IT\"\n\trows=\"6\"\n\tcols=\"\"\n\tdefault=\"Questo \u00e8 il testo introduttivo in IT\"\n\tdescription=\"\"\n\tmessage=\"\"\n\tclass=\"text_area\"\n\tfilter=\"safehtml\"\n\thint=\"\"\n\trequired=\"\"\n\tvalidate=\"\"\n\treadonly=\"false\"\n\tdisabled=\"false\"\n\tshowon=\"\"\n\tonchange=\"\"\n\/>",
+    "xml": "<field\n\ttype=\"editor\"\n\tname=\"reservation_summary_it\"\n\tlabel=\"Reservation summary IT\"\n\tdefault=\"Sintesi della prenotazione\r\n\r\nLa tua prenotazione \u00e8 stata Inserita e verr\u00e0 presa in carico dai custodi.\r\nPer favore considera che questa prenotazione verr\u00e0 confermata solo tramite contatto diretto da parte dei custodi.\r\nHai dato il tuo consenso al trattamento dei dati personali all'atto di compilazione di questa richiesta il\r\n\r\nPrendi visione dei documenti che regolano la presenza nelle Basi\r\n\r\nRegolamento delle Basi\r\nProcedure di Sicurezza delle Basi\r\n\r\nVerifica sempre sul sito http:\/\/www.scoutcodera.it le notizie aggiornate, e controlla i calendari delle prenotazioni nella home page.\r\nPer ogni comunicazione puoi contattarci a centralina.codera@gmail.com\r\n\r\nI custodi delle basi scout della val Codera\"\n\tdescription=\"\"\n\tmessage=\"\"\n\twidth=\"\"\n\theight=\"\"\n\tcols=\"\"\n\trows=\"6\"\n\tbuttons=\"no\"\n\tsyntax=\"\"\n\thide=\"\"\n\teditor=\"tinymce|codemirror\"\n\tfilter=\"safehtml\"\n\trequired=\"\"\n\tvalidate=\"\"\n\tshowon=\"\"\n\/>",
     "datalenght": "1024",
     "javascript_view_footer": "",
     "css_views": "",
@@ -26,7 +26,7 @@
     "@dependencies": [
         {
             "key": "guid",
-            "value": "76fe1250-6fa7-49e5-a0ee-f06d8d4c9f99",
+            "value": "51f288d2-6eaa-42bc-a182-a6f69b3032b8",
             "entity": "fieldtype",
             "table": "#__componentbuilder_fieldtype",
             "direction": "out"
