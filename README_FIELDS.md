@@ -142,6 +142,8 @@ This preserves version control while allowing your own field improvements to liv
  - **Trek_modal** | [Details](src/field/69563472-c476-4bfc-b249-5add27909a68) | [Settings](src/field/69563472-c476-4bfc-b249-5add27909a68/item.json)
  - **Unit type** | [Details](src/field/50f8c0c6-60ef-4b2f-a4ab-35d7262cb37f) | [Settings](src/field/50f8c0c6-60ef-4b2f-a4ab-35d7262cb37f/item.json)
  - **Water comments** | [Details](src/field/7b9ada22-e39d-4ed6-8486-a0d81f31a709) | [Settings](src/field/7b9ada22-e39d-4ed6-8486-a0d81f31a709/item.json)
+ - **Welcome message EN** | [Details](src/field/6601f4a7-328f-4ba3-b3db-42ca9b4d5734) | [Settings](src/field/6601f4a7-328f-4ba3-b3db-42ca9b4d5734/item.json)
+ - **Welcome message IT** | [Details](src/field/73be6587-8248-4c25-81f6-b02f8c90e32e) | [Settings](src/field/73be6587-8248-4c25-81f6-b02f8c90e32e/item.json)
  - **email** | [Details](src/field/8cc3a33c-7e37-44c4-8993-4168cb0cb15a) | [Settings](src/field/8cc3a33c-7e37-44c4-8993-4168cb0cb15a/item.json)
  - **ta** | [Details](src/field/96d63e51-c004-42f0-8dd4-ffd711ad391e) | [Settings](src/field/96d63e51-c004-42f0-8dd4-ffd711ad391e/item.json)
  - **tb** | [Details](src/field/64dc5d42-2334-46e7-8372-e1b5e2ac9424) | [Settings](src/field/64dc5d42-2334-46e7-8372-e1b5e2ac9424/item.json)
