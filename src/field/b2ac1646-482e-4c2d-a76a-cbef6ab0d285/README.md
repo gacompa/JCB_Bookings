@@ -12,7 +12,7 @@
 	size="10"
 	maxlength="50"
 	default=""
-	description="Enter some description"
+	description="Enter a valid phone number"
 	class="text_area"
 	readonly="false"
 	disabled="false"
@@ -23,7 +23,6 @@
 	hint="333 1234567"
 	showon=""
 	onchange=""
-	validate="email"
 />
 ```
 
