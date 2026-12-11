@@ -1,5 +1,5 @@
 ### JCB! Field
-# Reservation Status
+# Reservation status
 
 > Field Type: List
 
@@ -11,17 +11,17 @@
 	label="Reservation status"
 	description=""
 	message=""
-	class="hide-field "
+	class=""
 	layout="joomla.form.field.list-fancy-select"
 	multiple="false"
 	filter=""
 	required=""
 	validate=""
-	option=" 0|Inserted,
-1|Work_in_progress,
-2|Accepted,
-3|Rejected,
-4|Retired"
+	option="Inserted,
+Work_in_progress,
+Accepted,
+Rejected,
+Retired"
 	useglobal=""
 	default="0"
 	showon=""
