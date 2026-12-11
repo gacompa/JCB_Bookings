@@ -23,7 +23,6 @@
 	hint="333 1234567"
 	showon=""
 	onchange=""
-	validate="email"
 />
 ```
 
