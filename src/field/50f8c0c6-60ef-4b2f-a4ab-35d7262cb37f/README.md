@@ -17,13 +17,13 @@
 	filter=""
 	required=""
 	validate=""
-	option="0|Clan / Fuoco,
-1|Noviziato,
-2|Campo Scuola,
-3|Squadriglia / A. Squadriglia,
-4|Reparto,
-5|Comunità Capi,
-6|Altro (specificare in note)"
+	option="Clan / Fuoco,
+Noviziato,
+Campo Scuola,
+Squadriglia / A. Squadriglia,
+Reparto,
+Comunità Capi,
+Altro (specificare in note)"
 	useglobal=""
 	default="0"
 	showon=""
@@ -33,7 +33,7 @@
 
 ## Database:
 - Data type: VARCHAR
-- Data length: 7
+- Data length: 255
 - Data default: 
 - Null switch: NULL
 - Index: NOT INDEX
