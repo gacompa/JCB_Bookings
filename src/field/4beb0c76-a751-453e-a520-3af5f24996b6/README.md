@@ -1,28 +1,43 @@
 ### JCB! Field
-# Confirmation text IT
+# Reservation summary IT
 
-> Field Type: Textarea
+> Field Type: Editor
 
 ## Field XML:
 ```xml
 <field
-	type="textarea"
-	name="confirmation_text_it"
-	label="Confirmation IT"
-	rows="6"
-	cols=""
-	default="Questo è il testo introduttivo in IT"
+	type="editor"
+	name="reservation_summary_it"
+	label="Reservation summary IT"
+	default="Sintesi della prenotazione
+
+La tua prenotazione è stata Inserita e verrà presa in carico dai custodi.
+Per favore considera che questa prenotazione verrà confermata solo tramite contatto diretto da parte dei custodi.
+Hai dato il tuo consenso al trattamento dei dati personali all'atto di compilazione di questa richiesta il
+
+Prendi visione dei documenti che regolano la presenza nelle Basi
+
+Regolamento delle Basi
+Procedure di Sicurezza delle Basi
+
+Verifica sempre sul sito http://www.scoutcodera.it le notizie aggiornate, e controlla i calendari delle prenotazioni nella home page.
+Per ogni comunicazione puoi contattarci a centralina.codera@gmail.com
+
+I custodi delle basi scout della val Codera"
 	description=""
 	message=""
-	class="text_area"
+	width=""
+	height=""
+	cols=""
+	rows="6"
+	buttons="no"
+	syntax=""
+	hide=""
+	editor="tinymce|codemirror"
 	filter="safehtml"
-	hint=""
 	required=""
 	validate=""
-	readonly="false"
-	disabled="false"
 	showon=""
-	onchange=""
 />
 ```
 
