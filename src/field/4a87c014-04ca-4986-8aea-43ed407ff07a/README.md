@@ -25,7 +25,7 @@ ORDER BY sort_order ASC, name ASC"
 	key_field="id"
 	value_field="name"
 	translate=""
-	showon=""
+	showon="reservation_type!:Hike"
 />
 ```
 
