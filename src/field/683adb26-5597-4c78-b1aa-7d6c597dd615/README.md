@@ -1,5 +1,5 @@
 ### JCB! Field
-# Confirmation text EN
+# Reservation summary EN
 
 > Field Type: Editor
 
@@ -7,9 +7,22 @@
 ```xml
 <field
 	type="editor"
-	name="confirmation_text_en"
-	label="Confirmation EN"
-	default="This is the introduction text in EN"
+	name="reservation_summary_en"
+	label="Reservation summary EN"
+	default="Reservation summary
+
+Your reservation has been received and will be managed by the team.
+Please consider that this reservation will be confirmed only by direct contact with the team.
+You have given your consent to the personal data mangement on
+Please hae a look at the rules
+
+Regolamento delle Basi
+Procedure di Sicurezza delle Basi
+
+Always check on the site https://www.scoutcodera.it for news.
+Should you have any need contact us at centralina.codera@gmail.com
+
+I custodi delle basi scout della val Codera"
 	description=""
 	message=""
 	width=""
@@ -19,7 +32,7 @@
 	buttons="no"
 	syntax=""
 	hide=""
-	editor="codemirror|none"
+	editor="tinymce|codemirror"
 	filter="safehtml"
 	required=""
 	validate=""
