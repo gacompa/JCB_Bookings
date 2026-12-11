@@ -9,14 +9,16 @@
 	type="sql"
 	name="stop_01"
 	label="Stop 01"
-	query="SELECT id, name, 0 AS sort_order
+	query="SELECT '' AS id, '' AS name, 0 AS sort_order
+UNION ALL
+SELECT name AS id, name AS name, 1 AS sort_order
 FROM #__###component###_location
 WHERE published = 1
 UNION ALL
-SELECT -1 AS id, 'Altro' AS name, 1 AS sort_order
+SELECT -1 AS id, 'Other (details in notes)' AS name, 2 AS sort_order
 ORDER BY sort_order ASC, name ASC"
-	default="Centralina"
-	required="false"
+	default="1"
+	required="true"
 	readonly="false"
 	disabled="false"
 	description="Select a stop location"
