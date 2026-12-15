@@ -11,7 +11,7 @@
 	label="Notes"
 	rows="10"
 	cols="5"
-	default="default text"
+	default=""
 	description="Text Area"
 	message=""
 	class="text_area"
