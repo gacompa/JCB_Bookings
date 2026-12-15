@@ -8,7 +8,7 @@
     "on_get_model_field": "",
     "on_save_model_field": "",
     "initiator_on_get_model": "",
-    "xml": "<field\n\ttype=\"list\"\n\tname=\"unit_type\"\n\tlabel=\"Select a unit type\"\n\tdescription=\"\"\n\tmessage=\"\"\n\tclass=\"list_class\"\n\tlayout=\"joomla.form.field.list-fancy-select\"\n\tmultiple=\"false\"\n\tfilter=\"\"\n\trequired=\"\"\n\tvalidate=\"\"\n\toption=\"Clan \/ Fuoco,\r\nNoviziato,\r\nCampo Scuola,\r\nSquadriglia \/ A. Squadriglia,\r\nReparto,\r\nComunit\u00e0 Capi,\r\nAltro (specificare in note)\"\n\tuseglobal=\"\"\n\tdefault=\"0\"\n\tshowon=\"\"\n\tonchange=\"\"\n\/>",
+    "xml": "<field\n\ttype=\"list\"\n\tname=\"unit_type\"\n\tlabel=\"Unit type\"\n\tdescription=\"\"\n\tmessage=\"\"\n\tclass=\"list_class\"\n\tlayout=\"joomla.form.field.list-fancy-select\"\n\tmultiple=\"false\"\n\tfilter=\"\"\n\trequired=\"\"\n\tvalidate=\"\"\n\toption=\"Clan \/ Fuoco,\r\nNoviziato,\r\nCampo Scuola,\r\nSquadriglia \/ A. Squadriglia,\r\nReparto,\r\nComunit\u00e0 Capi,\r\nAltro (specificare in note)\"\n\tuseglobal=\"\"\n\tdefault=\"\"\n\tshowon=\"\"\n\tonchange=\"\"\n\/>",
     "datalenght": "255",
     "javascript_view_footer": "",
     "css_views": "",
