@@ -13,19 +13,19 @@
 UNION ALL
 SELECT name AS id, name AS name, 1 AS sort_order
 FROM #__###component###_location
-WHERE published = 1
+WHERE published = 1 AND is_trek_stop = 1
 UNION ALL
 SELECT -1 AS id, 'Other (details in notes)' AS name, 2 AS sort_order
 ORDER BY sort_order ASC, name ASC"
-	default="1"
-	required="true"
+	default=""
+	required="false"
 	readonly="false"
 	disabled="false"
 	description="Select a stop location"
 	key_field="id"
 	value_field="name"
 	translate=""
-	showon=""
+	showon="reservation_type:Trek"
 />
 ```
 
