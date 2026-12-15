@@ -141,7 +141,7 @@ $confirmationText = (string) $params->get($field, '');
 					</tr>
 					<tr>
 						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_STOP_01_LABEL'); ?></strong></th>
-						<td><?php echo bookingsEscape($item->stop_01 ?? ''); ?></td>
+						<td><?php echo bookingsEscape($item->stop_base ?? ''); ?></td>
 					</tr>
 					<tr>
 						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_DATEFIRSTSTOP_LABEL'); ?></strong></th>
