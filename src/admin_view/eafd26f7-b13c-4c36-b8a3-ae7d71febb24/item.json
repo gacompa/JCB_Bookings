@@ -131,10 +131,10 @@
     "mysql_table_engine": "InnoDB",
     "add_view_toolbar": 0,
     "mysql_table_collate": "utf8mb4_unicode_ci",
-    "view_toolbar": null,
+    "view_toolbar": "",
     "add_sql": 1,
     "add_views_toolbar": 0,
-    "views_toolbar": null,
+    "views_toolbar": "",
     "guid": "eafd26f7-b13c-4c36-b8a3-ae7d71febb24",
     "add_php_ajax": 0,
     "@dependencies": [
