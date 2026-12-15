@@ -21,9 +21,10 @@ a.applicant_phone AS applicant_phone
 a.chief_name AS chief_name
 a.chief_email AS chief_email
 a.chief_phone AS chief_phone
-a.datefirststop AS datefirststop
 a.participants AS participants
 a.assistant_presence AS assistant_presence
+a.datefirststop AS datefirststop
+a.stop_base AS stop_base
 a.stop_01 AS stop_01
 a.stop_02 AS stop_02
 a.stop_03 AS stop_03
