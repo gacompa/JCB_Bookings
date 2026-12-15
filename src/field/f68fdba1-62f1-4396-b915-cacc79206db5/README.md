@@ -11,9 +11,11 @@
 	label="Stop 03"
 	query="SELECT '' AS id, '' AS name, 0 AS sort_order
 UNION ALL
-SELECT id, name, 1 AS sort_order
+SELECT name AS id, name AS name, 1 AS sort_order
 FROM #__###component###_location
-WHERE published = 1
+WHERE published = 1 AND is_trek_stop = 1
+UNION ALL
+SELECT -1 AS id, 'Other (details in notes)' AS name, 2 AS sort_order
 ORDER BY sort_order ASC, name ASC"
 	default=""
 	required="false"
@@ -23,7 +25,7 @@ ORDER BY sort_order ASC, name ASC"
 	key_field="id"
 	value_field="name"
 	translate=""
-	showon="reservation_type!:Hike"
+	showon="reservation_type:Trek"
 />
 ```
 
