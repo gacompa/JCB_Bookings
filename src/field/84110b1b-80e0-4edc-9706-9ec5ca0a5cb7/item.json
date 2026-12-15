@@ -1,0 +1,35 @@
+{
+    "name": "Stop Base",
+    "fieldtype": "d4c16f1e-fd6e-4714-90eb-f9d97edd9c32",
+    "datatype": "VARCHAR",
+    "indexes": "0",
+    "null_switch": "NULL",
+    "store": 0,
+    "on_get_model_field": "",
+    "on_save_model_field": "",
+    "initiator_on_get_model": "",
+    "xml": "<field\n\ttype=\"sql\"\n\tname=\"stop_base\"\n\tlabel=\"Stop Base\"\n\tquery=\"SELECT '' AS id, '' AS name, 0 AS sort_order\r\nUNION ALL\r\nSELECT name AS id, name AS name, 1 AS sort_order\r\nFROM #__###component###_location\r\nWHERE published = 1 AND is_hike_stop = 1\r\nUNION ALL\r\nSELECT -1 AS id, 'Other (details in notes)' AS name, 2 AS sort_order\r\nORDER BY sort_order ASC, name ASC\"\n\tdefault=\"\"\n\trequired=\"false\"\n\treadonly=\"false\"\n\tdisabled=\"false\"\n\tdescription=\"Select a stop location\"\n\tkey_field=\"id\"\n\tvalue_field=\"name\"\n\ttranslate=\"\"\n\tshowon=\"reservation_type:Hike\"\n\/>",
+    "datalenght": "255",
+    "javascript_view_footer": "",
+    "css_views": "",
+    "css_view": "",
+    "datadefault_other": "",
+    "datadefault": "",
+    "datalenght_other": "",
+    "javascript_views_footer": "",
+    "add_css_view": 0,
+    "add_css_views": 0,
+    "add_javascript_view_footer": 0,
+    "add_javascript_views_footer": 0,
+    "initiator_on_save_model": "",
+    "guid": "84110b1b-80e0-4edc-9706-9ec5ca0a5cb7",
+    "@dependencies": [
+        {
+            "key": "guid",
+            "value": "d4c16f1e-fd6e-4714-90eb-f9d97edd9c32",
+            "entity": "fieldtype",
+            "table": "#__componentbuilder_fieldtype",
+            "direction": "out"
+        }
+    ]
+}
