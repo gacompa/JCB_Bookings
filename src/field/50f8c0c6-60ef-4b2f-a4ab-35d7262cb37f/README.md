@@ -8,7 +8,7 @@
 <field
 	type="list"
 	name="unit_type"
-	label="Select a unit type"
+	label="Unit type"
 	description=""
 	message=""
 	class="list_class"
@@ -25,7 +25,7 @@ Reparto,
 Comunità Capi,
 Altro (specificare in note)"
 	useglobal=""
-	default="0"
+	default=""
 	showon=""
 	onchange=""
 />
