@@ -100,63 +100,63 @@ $confirmationText = (string) $params->get($field, '');
 				<tbody>
 
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_ID_CODE_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_ID_CODE_LABEL'); ?></strong></td>
 						<td><strong><?php echo bookingsEscape($item->id_code ?? ''); ?></strong></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_GROUP_NAME_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_GROUP_NAME_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->group_name ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_REGION_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_REGION_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->region ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_UNIT_TYPE_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_UNIT_TYPE_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->unit_type ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_NAME_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_NAME_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->applicant_name ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_PHONE_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_PHONE_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->applicant_phone ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_EMAIL_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_APPLICANT_EMAIL_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->applicant_email ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_NAME_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_NAME_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->chief_name ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_PHONE_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_PHONE_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->chief_phone ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_EMAIL_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_CHIEF_EMAIL_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->chief_email ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_STOP_01_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_STOP_01_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->stop_base ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_DATEFIRSTSTOP_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_DATEFIRSTSTOP_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->datefirststop ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_PARTICIPANTS_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_PARTICIPANTS_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->participants ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_ASSISTANT_PRESENCE_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_ASSISTANT_PRESENCE_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->assistant_presence ?? ''); ?></td>
 					</tr>
 					<tr>
-						<td scope="row" style="padding: 0 24px 0 0" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_NOTES_LABEL'); ?></strong></th>
+						<td scope="row" style="padding: 0 24px 0 0;white-space: nowrap" ><strong><?php echo Text::_('COM_BOOKINGS_RESERVATION_NOTES_LABEL'); ?></strong></td>
 						<td><?php echo bookingsEscape($item->notes ?? ''); ?></td>
 					</tr>
 				</tbody>
