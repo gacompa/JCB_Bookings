@@ -1,5 +1,5 @@
 ### JCB! Joomla Component
-# Bookings (v1.0.28)
+# Bookings (v1.0.29)
 ## Bookings (Bookings)
 
 > Management of bookings for hikes or routes
