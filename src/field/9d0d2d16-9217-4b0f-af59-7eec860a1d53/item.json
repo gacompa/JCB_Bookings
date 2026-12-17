@@ -9,7 +9,7 @@
     "on_save_model_field": "",
     "initiator_on_get_model": "",
     "xml": "<field\n\ttype=\"textarea\"\n\tname=\"notes\"\n\tlabel=\"Notes\"\n\trows=\"10\"\n\tcols=\"5\"\n\tdefault=\"\"\n\tdescription=\"Text Area\"\n\tmessage=\"\"\n\tclass=\"text_area\"\n\tfilter=\"raw\"\n\thint=\"\"\n\trequired=\"false\"\n\tvalidate=\"\"\n\treadonly=\"false\"\n\tdisabled=\"false\"\n\tshowon=\"\"\n\tonchange=\"\"\n\/>",
-    "datalenght": "255",
+    "datalenght": "2048",
     "javascript_view_footer": "",
     "css_views": "",
     "css_view": "",
